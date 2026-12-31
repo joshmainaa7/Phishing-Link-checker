@@ -1,0 +1,37 @@
+# Known brand names to protect against typosquatting / impersonation.
+# One registrable name per line (the part before the TLD).
+# Lines starting with # are ignored.
+#
+# Tip: for real coverage, append the Tranco top-sites list
+# (https://tranco-list.eu) stripped down to registrable names.
+
+google
+facebook
+youtube
+amazon
+apple
+microsoft
+paypal
+netflix
+instagram
+whatsapp
+linkedin
+twitter
+wikipedia
+yahoo
+outlook
+dropbox
+coinbase
+binance
+
+# Kenyan / regional banks & services
+safaricom
+mpesa
+kcb
+equitybank
+coop
+absa
+ncba
+stanbic
+dtbafrica
+familybank
